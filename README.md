@@ -1,5 +1,7 @@
 # fpgaConvNet HLS
 
+> **About this copy.** The original project is [AlexMontgomerie/fpgaconvnet-hls](https://github.com/AlexMontgomerie/fpgaconvnet-hls). This copy contains our synthesis fixes. The PyPI package below is the original one. License and authorship stay with the original.
+
 This repository is part of the fpgaConvNet framework, designed to solve the complex mapping problem of Convolutional Neural Networks (CNN) onto Field Programmable Gate Array (FPGA) devices.
 The HLS repository contains the hardware implementation of CNN building blocks, and performs the mapping automation of a CNN model description to hardware.
 
